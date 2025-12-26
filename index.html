@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Coming Soon | Custom Timer</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="overlay">
+        <div class="content-box">
+          <h2>We are coming soon</h2>
+          <h3>25 Dec 2025 - 15:00 PM</h3>
+          <!-- New Date Selector Field -->
+          <div class="date-selector">
+            <label class="section-title">Set Launch Moment</label>
+            <div class="selector-group">
+              <div class="input-wrapper">
+                <label for="end-date">Date</label>
+                <input type="date" id="end-date" value="2025-12-27" />
+              </div>
+              <div class="input-wrapper">
+                <label for="end-time">Time</label>
+                <input type="time" id="end-time" value="15:00" />
+              </div>
+            </div>
+          </div>
+
+          <div class="countdown-container">
+            <div class="col">
+              <input type="text" id="days" value="00" readonly />
+              <label>Days</label>
+            </div>
+            <div class="col">
+              <input type="text" id="hours" value="00" readonly />
+              <label>Hours</label>
+            </div>
+            <div class="col">
+              <input type="text" id="minutes" value="00" readonly />
+              <label>Minutes</label>
+            </div>
+            <div class="col">
+              <input type="text" id="seconds" value="00" readonly />
+              <label>Seconds</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
